@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "385444182418",
+    "project_id": "savora-8ffb0",
+    "storage_bucket": "savora-8ffb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385444182418:android:6d1bae1c1e3b1ac787694b",
+        "android_client_info": {
+          "package_name": "com.example.myappsavoraoficial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLII5fjs-AGSsnOENwMo0xOWXaMG1PpMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
