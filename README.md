@@ -62,7 +62,7 @@ Cloud Firestore almacena la información relacionada con los usuarios y sus rece
 
 No se deben publicar contraseñas privadas, claves de cuentas de servicio ni credenciales administrativas.
 
-## 8. Base de datos
+## 8. Datos
 
 **Servicio utilizado: Cloud Firestore (Firebase).**
 
